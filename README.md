@@ -97,5 +97,5 @@ Atuo para garantir que softwares sejam entregues com qualidade, combinando teste
 - 💼 **LinkedIn:** [linkedin.com/in/rafael-isidro](https://www.linkedin.com/in/rafael-isidro/)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=d45980&height=100&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00c37a&height=100&section=footer" alt="" />
 </p>

@@ -19,11 +19,6 @@ Sou **Rafael Isidro**, **Analista de Qualidade e Automação de Testes**, entusi
 
 Atuo para garantir que softwares sejam entregues com qualidade, combinando testes manuais e automatizados para encontrar falhas cedo, reduzir retrabalho e dar mais confiança às entregas.
 
-<p align="center">
-  <i>“A qualidade nunca é um acidente. É sempre o resultado de um esforço inteligente.”</i>
-  <br>
-  <strong>— John Ruskin</strong>
-</p>
 
 ---
 
